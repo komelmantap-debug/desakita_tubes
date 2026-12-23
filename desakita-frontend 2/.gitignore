@@ -1,0 +1,7 @@
+node_modules
+dist
+.DS_Store
+*.local
+tmp_crops
+tmp_photos
+tmp_search.json

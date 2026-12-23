@@ -1,0 +1,7 @@
+{
+  "rewrites": [
+    { "source": "/pemerintah", "destination": "/pemerintah.html" },
+    { "source": "/pemerintah/(.*)", "destination": "/pemerintah.html" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
